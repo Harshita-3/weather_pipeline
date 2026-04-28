@@ -1,0 +1,47 @@
+[
+  {
+    "city": "Delhi",
+    "temperature": 30.2,
+    "humidity": 41,
+    "wind_speed": 0.9,
+    "weather_code": 0,
+    "fetched_at": "2026-04-29T00:40:47.557704",
+    "recorded_at": "2026-04-29T00:30"
+  },
+  {
+    "city": "Mumbai",
+    "temperature": 27.8,
+    "humidity": 88,
+    "wind_speed": 0.9,
+    "weather_code": 95,
+    "fetched_at": "2026-04-29T00:40:48.967656",
+    "recorded_at": "2026-04-29T00:30"
+  },
+  {
+    "city": "Bengaluru",
+    "temperature": 28.5,
+    "humidity": 41,
+    "wind_speed": 5.9,
+    "weather_code": 0,
+    "fetched_at": "2026-04-29T00:40:50.372926",
+    "recorded_at": "2026-04-29T00:30"
+  },
+  {
+    "city": "Gurugram",
+    "temperature": 27.3,
+    "humidity": 46,
+    "wind_speed": 2.9,
+    "weather_code": 0,
+    "fetched_at": "2026-04-29T00:40:51.894854",
+    "recorded_at": "2026-04-29T00:30"
+  },
+  {
+    "city": "Hyderabad",
+    "temperature": 30.0,
+    "humidity": 49,
+    "wind_speed": 7.5,
+    "weather_code": 0,
+    "fetched_at": "2026-04-29T00:40:53.437967",
+    "recorded_at": "2026-04-29T00:30"
+  }
+]
